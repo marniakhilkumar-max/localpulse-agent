@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LocalPulse Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p>Privacy-Preserving Local Intelligence</p>
+        <h1>Real-time machine health signals without exposing private data.</h1>
+        <span>CPU · Memory · Disk · Battery · Workload Risk · Agent Recommendations</span>
+      </section>
+
+      <section class="cards">
+        <article><span>Risk</span><strong id="risk">Loading</strong></article>
+        <article><span>CPU Load</span><strong id="cpu">--</strong></article>
+        <article><span>Memory</span><strong id="memory">--</strong></article>
+        <article><span>Disk</span><strong id="disk">--</strong></article>
+      </section>
+
+      <section class="layout">
+        <div class="panel">
+          <h2>Live Trend</h2>
+          <canvas id="trend" width="900" height="260"></canvas>
+        </div>
+        <div class="panel">
+          <h2>Agent Recommendations</h2>
+          <div id="findings" class="findings"></div>
+        </div>
+      </section>
+
+      <section class="panel privacy">
+        <h2>Privacy Contract</h2>
+        <p>
+          This project uses only aggregate machine metrics. It does not collect file names, process
+          names, environment variables, browser history, command history, network payloads, or secrets.
+        </p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
