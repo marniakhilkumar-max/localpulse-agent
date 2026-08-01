@@ -21,6 +21,20 @@ This project is designed to show a real-world use case without exposing private 
 - Serves a polished browser dashboard with live cards, trend charts, risk timeline, and recommendation panels.
 - Includes safety controls so sensitive data is never collected or displayed.
 
+## Generated Demo Dataset
+
+LocalPulse includes a generated privacy-safe telemetry dataset for GitHub review and offline demos:
+
+- `data/generated_demo_telemetry.csv` - 240 simulated time steps with CPU load, memory pressure, disk usage, battery percentage, risk label, and simulated workload type.
+
+The generated dataset does not include machine identifiers, file names, process names, user names, secrets, browser data, or network payloads.
+
+Regenerate it with:
+
+```bash
+python3 scripts/generate_demo_telemetry.py
+```
+
 ## Why This Is Useful
 
 Many AI portfolios only show static demos. LocalPulse Agent shows a live use case running on the user's own machine:
